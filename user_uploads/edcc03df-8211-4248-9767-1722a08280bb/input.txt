@@ -1,0 +1,3 @@
+file 'C:/Users/hp/OneDrive/Desktop/vidSnapAICode/user_uploads/edcc03df-8211-4248-9767-1722a08280bb/IMG-20230814-WA0008.jpg'
+duration 3
+file 'C:/Users/hp/OneDrive/Desktop/vidSnapAICode/user_uploads/edcc03df-8211-4248-9767-1722a08280bb/IMG-20230814-WA0008.jpg'

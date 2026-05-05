@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block title %}Gallery - AI Reel Generator{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/gallery.css') }}">
+{% endblock %}
+
+{% block content %}
+<div class="container gallery-container">
+    <h1 class="gallery-title">Reel Gallery</h1>
+     <div class="reel-container">
+    {% for reel in reels %}
+       <div class="reel">
+            <video src="/static/reels/{{reel}}" controls muted></video>
+
+        </div> 
+        
+    {% endfor %}
+</div>
+</div>
+<script>
+const videos = document.querySelectorAll("video");
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.play();
+        } else {
+            entry.target.pause();
+        }
+    });
+}, { threshold: 0.7 });
+
+videos.forEach(video => {
+    observer.observe(video);
+});
+</script>
+ 
+{% endblock %} 
